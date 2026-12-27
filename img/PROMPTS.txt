@@ -1,0 +1,88 @@
+IMAGE ASSET CREATION NOTES / NOTATKI GRAFIK
+
+All assets generated with OpenAI ImageGen based on the user's actual project descriptions. Mockups are not screenshots. Short descriptions below cover corrected or later assets; initial prompts are reproduced where available.
+
+luma-browser.jpg
+Use case: product-mockup. Asset type: wide 2:1 portfolio project cover. Create an understated, realistic product design mockup for the independent desktop browser Luma Browser: straight-on laptop or flat application window, dark graphite custom chrome, slim left tab sidebar, lilac accent, clean new-tab page with a simple search field and the exact small word 'Luma'. The UI is intentionally an original illustrative design, not a clone of another browser. Refined typography, realistic proportions, soft light, muted charcoal background. Clear centered composition that survives a wide crop. No neon, holograms, noisy effects, garbled text, stock-image watermark or additional brands.
+
+ur-plan.jpg
+Use case: product-mockup. Asset type: wide 2:1 portfolio cover. Clean editorial product photo of two modern smartphones on a neutral desaturated slate studio surface, showing an original timetable app concept: restrained dark mode UI, clearly aligned weekly schedule blocks in muted blue and purple, a day agenda on the second device. Realistic physical materials, softly diffused natural daylight, believable spacing, no university logo or official branding, no invented personal names, no clutter or large typography. Minimal, professional, shippable app mockup, not futuristic. Keep key devices centered and fully within the middle 65% for wide crop.
+
+ur-plan-web.jpg
+Use case: ui-mockup. Asset type: wide 2:1 portfolio cover. A realistic, clean original web application desktop dashboard for managing a university timetable. Show a large calendar grid with weekdays and restrained cyan/lilac class blocks, slim navigation and a compact summary panel, flat web interface as an illustrative mockup on a charcoal desk-style backdrop. Crisp sensible grid, readable visual hierarchy, minimal or no text, realistic UI not concept art. No school logo, no fake real personal names, no neon, no sci-fi. Centered content.
+
+jarvis.jpg
+Use case: product-mockup. Asset type: wide 2:1 portfolio cover. A real-looking desktop application concept for a local offline voice assistant. Dark elegant compact window with clean purple waveform, a restrained circular microphone indicator, a short neutral command history represented by simple lines and a small settings area. Exact title 'Jarvis Local' if text is used. Minimalist studio product showcase, graphite background and gentle violet highlights. Natural believable software UI, no humanoid character, no futuristic holograms, no AI-style glow, no logos or watermark. Centered wide crop.
+
+clearos.jpg
+Use case: product-mockup. Asset type: wide 2:1 portfolio card, original illustrative product visualization. Natural, restrained professional style, centered focal content, believable alignment and UI proportions, muted graphite/slate/lavender palette where suitable. No excessive glow, holograms, impossible devices, stock watermarks, extra brands, or decorative filler. An original visual presentation of ClearOS, a personalized Windows-derived desktop environment. Show a centered desktop monitor or clean frontal software mockup with soft charcoal-purple abstract wallpaper, a compact centered taskbar, understated system configuration window and tidy interface. Small exact text 'ClearOS' only within window. Do not copy any identifiable proprietary Windows UI exactly; this is a distinct customization concept. Minimal, professional.
+
+frameos.jpg
+Use case: product-mockup. Asset type: wide 2:1 portfolio card, original illustrative product visualization. Natural, restrained professional style, centered focal content, believable alignment and UI proportions, muted graphite/slate/lavender palette where suitable. No excessive glow, holograms, impossible devices, stock watermarks, extra brands, or decorative filler. A realistic photograph-style product visual of a neat modern gaming PC station with a black monitor showing an original kiosk-like game selection and session dashboard, with large game tiles, time remaining indicator and simple controls. Dark graphite desk, subtle muted cyan accents, natural monitor glow, modest gaming hardware, no visible game brands or copied launcher UI. Title 'FrameOS' if text appears. No person.
+
+44games-website.jpg
+Dark game studio landing page. Showcase only No God Game: Tempestara, with a fantasy scene and genuine title; no fictional game names.
+
+44games-beta.jpg
+Use case: product-mockup. Asset type: wide 2:1 portfolio card, original illustrative product visualization. Natural, restrained professional style, centered focal content, believable alignment and UI proportions, muted graphite/slate/lavender palette where suitable. No excessive glow, holograms, impossible devices, stock watermarks, extra brands, or decorative filler. Straight-on product UI mockup of a web administration dashboard for a beta-testing platform. Compact side navigation, table of anonymous application IDs, status pills with restrained green/amber, a small summary row and simple filter controls. Light neutral panel on a charcoal presentation background. Small exact header '44Games Beta'. Plausible UX, no real people or personal data, no exaggerated charts or decorative badges.
+
+luma-website.jpg
+Dark purple download landing page for Luma Browser on Windows. Original app concept, without invented release date.
+
+wu-ur.jpg
+Light university timetable and announcement app mockup labeled WU UR, two mobile screens.
+
+jarvis-core.jpg
+Use case: product-mockup. Asset type: wide 2:1 portfolio card, original illustrative product visualization. Natural, restrained professional style, centered focal content, believable alignment and UI proportions, muted graphite/slate/lavender palette where suitable. No excessive glow, holograms, impossible devices, stock watermarks, extra brands, or decorative filler. Realistic technical workspace concept showing a modest server or small home-lab computer beside a monitor with a dark original device management dashboard for 'Jarvis Core', anonymous device rows, green health status, modest heartbeat chart and simple command panel. Natural ambient studio lighting, realistic hardware, no excessive glow or sci-fi motifs, no real personal data.
+
+44games-launcher.jpg
+Launcher concept showing only No God Game: Tempestara, dark UI with purple accent and 2D isometric fantasy artwork.
+
+44games-id.jpg
+Use case: product-mockup. Asset type: wide 2:1 portfolio card, original illustrative product visualization. Natural, restrained professional style, centered focal content, believable alignment and UI proportions, muted graphite/slate/lavender palette where suitable. No excessive glow, holograms, impossible devices, stock watermarks, extra brands, or decorative filler. Realistic original web authentication page concept for '44Games ID'. Centered dark simple account card, blank email and masked password fields, two neat actions, restrained mauve accent, subtle charcoal background and no stock illustrations. Crisp practical form hierarchy. No real personal information, no actual credentials, no extra brands or elaborate decoration.
+
+portfolio.jpg
+Use case: product-mockup. Asset type: wide 2:1 portfolio card, original illustrative product visualization. Natural, restrained professional style, centered focal content, believable alignment and UI proportions, muted graphite/slate/lavender palette where suitable. No excessive glow, holograms, impossible devices, stock watermarks, extra brands, or decorative filler. Straight-on presentation of a coherent developer portfolio website matching a graphite #101116 background, lavender accents, simple top navigation, large heading with exact text 'Patrick Jarosz', smaller 'Software & Game Developer', a clean monogram PJ placeholder in place of any personal portrait, and a quiet two-column grid of application cards below. Original, elegant editorial web design. No photograph of a person, no fake project names; detail text may be omitted.
+
+blog-strona-i-backend.jpg
+Editorial photo of website front end and administrative dashboard on workstation monitors.
+
+blog-powershell.jpg
+Desktop setup with terminal and notebook checklist.
+
+blog-seo-studio.jpg
+Website design and search result schematic on workstation.
+
+blog-projektowanie-planu.jpg
+Editorial photo of paper and mobile weekly class schedules, muted purple accents.
+
+blog-beta-testing.jpg
+Laptop with beta-test checklist and game controller.
+
+no-god-game.jpg
+Wide 2:1 concept of a 2D isometric dark fantasy tactical RPG. Tile-based ruins, 2D sprite characters, highlighted tactical grid, no 3D rendering or perspective camera.
+
+blog-git-zespol.jpg
+Developer workstation showing Git-like branching graph.
+
+blog-rust-tauri.jpg
+Editorial developer workstation showing Rust-like code and desktop task app.
+
+inf02-illustration.jpg
+Network switch, cables, motherboard and service tools, no fabricated certificate.
+
+blog-godot-loot.jpg
+2D pixel-art illustration of a closed chest, open chest, and chest with loot.
+
+inf03-illustration.jpg
+Laptop showing website and code with router, no fabricated certificate.
+
+blog-asystent-offline.jpg
+Workstation with microphone, headphones and audio waveform.
+
+blog-parser-pdf.jpg
+Printed timetable beside structured table on laptop, arrow showing transfer.
+
+icon.png / favicon.png
+Use case: logo-brand. Asset type: square website favicon and personal developer portfolio icon. Design an original minimalist monogram combining a capital P and J into one visually balanced, precise mark. An understated matte near-black charcoal square with subtly rounded corners, monogram in a single pale lavender color #B4A1F9, crisp geometric strokes, comfortable negative space, centered optical alignment. The mark must remain instantly legible at 16 and 32 pixels. Flat two-color vector-like design, no gradient, no 3D, no glow, no shadow, no extra words, no decoration, no mockup presentation. Render only the icon, transparent outside the rounded charcoal square. This is a new personal identity for Patrick Jarosz.
+

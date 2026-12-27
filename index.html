@@ -1,0 +1,916 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Patrick Jarosz">
+    <meta name="description" content="Portfolio Patricka Jarosza: projekty programistyczne, internetowe, gry i kwalifikacje zawodowe.">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Patrick Jarosz - Portfolio">
+    <meta property="og:description" content="Portfolio Patricka Jarosza: projekty programistyczne, internetowe, gry i kwalifikacje zawodowe.">
+    <meta property="og:locale" content="pl_PL">
+
+    <link rel="alternate" hreflang="en" href="en/index.html">
+    <link rel="icon" type="image/x-icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-v6-16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-v6-32.png">
+    <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-v6-48.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon-v6.png">
+    <link rel="mask-icon" href="img/safari-pinned-tab-v6.svg" color="#a78bfa">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script/year.js" defer></script>
+    <script src="script/navigation.js" defer></script>
+    <script src="script/theme.js" defer></script>
+    <script src="script/projects.js" defer></script>
+    <script src="script/assets.js" defer></script>
+    <script src="script/interactions.js" defer></script>
+    <script src="script/areas.js" defer></script>
+    <script src="script/contact.js" defer></script>
+
+    <title>Patrick Jarosz - Portfolio</title>
+</head>
+<body>
+
+    <div class="scroll-progress" aria-hidden="true"><div></div></div>
+    <a class="skip-link" href="#main">Przejdź do treści głównej</a>
+
+    <header id="top">
+        <div class="header-inner">
+            <a href="#me" class="logo"><img class="logo-mark" src="img/icon.png" alt="" width="35" height="35"> Patrick Jarosz</a>
+
+            <button type="button" class="menu-button" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
+
+            <nav id="main-nav" aria-label="Nawigacja główna">
+                <ul>
+                <li><a href="#me">O mnie</a></li>
+                <li><a href="#projekt">Projekty</a></li>
+                <li><a href="#skills">Technologie</a></li>
+                <li><a href="#education">Edukacja</a></li>
+                <li><a href="#qualifications">Kwalifikacje</a></li>
+                <li><a href="#experience">Doświadczenie</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-tools">
+                <a class="language icon-button" href="en/index.html" lang="en" hreflang="en" aria-label="English version" title="English version"><span class="globe-icon" aria-hidden="true"></span></a>
+                <button type="button" class="theme-button icon-button" aria-label="Zmień motyw" title="Zmień motyw" hidden><span class="theme-symbol" aria-hidden="true">☀</span></button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+
+        <section id="me">
+            <div class="intro">
+                <div class="intro-text">
+                    <p class="eyebrow">Portfolio programisty</p>
+                    <h1>Patrick <span>Jarosz</span></h1>
+                    <p class="subtitle">Software Developer &amp; IT Technician</p>
+                    <p>Jestem studentem informatyki na Uniwersytecie Rzeszowskim oraz absolwentem Zespołu Szkół nr 3 w Sanoku, gdzie kształciłem się w zawodzie technik informatyk.</p>
+                    <p>Zajmuję się tworzeniem aplikacji internetowych, mobilnych i desktopowych, gier 2D, bazami danych, administracją systemami, automatyzacją oraz serwisem komputerowym. Rozwijam projekty od pomysłu i architektury po testowanie i wdrażanie.</p>
+                    <p>W ramach 44Games Studio współtworzę gry i rozwijam infrastrukturę internetową zespołu. Stale poszerzam swoją wiedzę poprzez praktyczne projekty.</p>
+
+                    <div class="actions">
+                        <a class="button primary" href="#projekt">Zobacz projekty ↘</a>
+                        <a class="button" href="#contact">Kontakt</a>
+                        <a class="button" href="#areas">Zobacz obszary działalności</a>
+                    </div>
+                </div>
+
+                <div class="profile">
+                    <figure class="media profile-photo">
+                        <div class="media-placeholder" aria-hidden="true"><span>PJ</span></div>
+                        <img data-src="img/profile.jpg" alt="Zdjęcie Patricka Jarosza" loading="lazy" decoding="async" hidden>
+                    </figure>
+                    <div class="profile-info">
+                        <strong>Patrick Jarosz</strong>
+                        <p>Informatyka · Uniwersytet Rzeszowski</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="areas" aria-labelledby="areas-heading">
+            <div class="section-title">
+                <h2 id="areas-heading">Obszary działalności</h2>
+                <p>Liczba powiązanych pozycji z portfolio: projektów, zakresów kwalifikacji i doświadczeń. Jedna pozycja może występować w kilku obszarach. Wybierz obszar, aby zobaczyć przykłady.</p>
+            </div>
+            <div class="scope-chart" style="--max-count: 7">
+                <details class="scope-row">
+                    <summary class="scope-summary" style="--count: 5">
+                        <span class="scope-label"><span class="glyph glyph-code" aria-hidden="true"></span><span>Aplikacje desktopowe i mobilne</span></span>
+                        <span class="scope-track" aria-hidden="true"><span class="scope-fill"></span></span>
+                        <span class="scope-count" aria-label="5 powiązanych pozycji">5</span>
+                        <span class="scope-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="scope-details">
+                        <p>Tworzenie aplikacji, logiki, interfejsów oraz integracji z urządzeniami i usługami.</p>
+                        <ul class="scope-examples">
+                            <li><a href="projekty/luma-browser.html">Luma Browser</a></li>
+                            <li><a href="projekty/ur-plan.html">UR Plan</a></li>
+                            <li><a href="projekty/jarvis.html">Jarvis Local</a></li>
+                            <li><a href="projekty/wu-ur.html">Wirtualna Uczelnia UR</a></li>
+                            <li><a href="projekty/44games-launcher.html">44Games Launcher</a></li>
+                        </ul>
+                    </div>
+                </details>
+                <details class="scope-row">
+                    <summary class="scope-summary" style="--count: 7">
+                        <span class="scope-label"><span class="glyph glyph-globe" aria-hidden="true"></span><span>Strony i aplikacje internetowe</span></span>
+                        <span class="scope-track" aria-hidden="true"><span class="scope-fill"></span></span>
+                        <span class="scope-count" aria-label="7 powiązanych pozycji">7</span>
+                        <span class="scope-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="scope-details">
+                        <p>Frontend, responsywność, dostępność, SEO oraz aplikacje internetowe.</p>
+                        <ul class="scope-examples">
+                            <li><a href="projekty/ur-plan-web.html">UR Plan Web</a></li>
+                            <li><a href="projekty/44games-website.html">44Games Studio - Website</a></li>
+                            <li><a href="projekty/44games-beta.html">44Games Beta Platform</a></li>
+                            <li><a href="projekty/luma-website.html">Luma Browser - Website</a></li>
+                            <li><a href="projekty/44games-id.html">44Games ID</a></li>
+                            <li><a href="projekty/portfolio.html">Portfolio - Patrick Jarosz</a></li>
+                            <li><a href="#inf03">INF.03 – zakres kwalifikacji</a></li>
+                        </ul>
+                    </div>
+                </details>
+                <details class="scope-row">
+                    <summary class="scope-summary" style="--count: 5">
+                        <span class="scope-label"><span class="glyph glyph-database" aria-hidden="true"></span><span>Backend i bazy danych</span></span>
+                        <span class="scope-track" aria-hidden="true"><span class="scope-fill"></span></span>
+                        <span class="scope-count" aria-label="5 powiązanych pozycji">5</span>
+                        <span class="scope-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="scope-details">
+                        <p>Projektowanie zaplecza aplikacji, baz danych, API, logowania i uprawnień.</p>
+                        <ul class="scope-examples">
+                            <li><a href="projekty/ur-plan-web.html">UR Plan Web</a></li>
+                            <li><a href="projekty/44games-beta.html">44Games Beta Platform</a></li>
+                            <li><a href="projekty/44games-id.html">44Games ID</a></li>
+                            <li><a href="projekty/jarvis-core.html">Jarvis Core &amp; Windows Agent</a></li>
+                            <li><a href="#inf03">INF.03 – zakres kwalifikacji</a></li>
+                        </ul>
+                    </div>
+                </details>
+                <details class="scope-row">
+                    <summary class="scope-summary" style="--count: 2">
+                        <span class="scope-label"><span class="glyph glyph-gamepad" aria-hidden="true"></span><span>Tworzenie gier</span></span>
+                        <span class="scope-track" aria-hidden="true"><span class="scope-fill"></span></span>
+                        <span class="scope-count" aria-label="2 powiązanych pozycji">2</span>
+                        <span class="scope-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="scope-details">
+                        <p>Godot, GDScript, mechaniki RPG 2D i współpraca zespołowa w 44Games Studio.</p>
+                        <ul class="scope-examples">
+                            <li><a href="projekty/no-god-game.html">No God Game: Tempestara</a></li>
+                            <li><a href="#experience-44games">44Games Studio – doświadczenie zespołowe</a></li>
+                        </ul>
+                    </div>
+                </details>
+                <details class="scope-row">
+                    <summary class="scope-summary" style="--count: 5">
+                        <span class="scope-label"><span class="glyph glyph-terminal" aria-hidden="true"></span><span>Systemy i automatyzacja</span></span>
+                        <span class="scope-track" aria-hidden="true"><span class="scope-fill"></span></span>
+                        <span class="scope-count" aria-label="5 powiązanych pozycji">5</span>
+                        <span class="scope-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="scope-details">
+                        <p>Konfiguracja środowisk, PowerShell, automatyzacja operacji oraz narzędzia systemowe.</p>
+                        <ul class="scope-examples">
+                            <li><a href="projekty/clearos.html">ClearOS</a></li>
+                            <li><a href="projekty/frameos.html">FrameOS</a></li>
+                            <li><a href="projekty/jarvis.html">Jarvis Local</a></li>
+                            <li><a href="projekty/jarvis-core.html">Jarvis Core &amp; Windows Agent</a></li>
+                            <li><a href="#inf02">INF.02 – zakres kwalifikacji</a></li>
+                        </ul>
+                    </div>
+                </details>
+                <details class="scope-row">
+                    <summary class="scope-summary" style="--count: 5">
+                        <span class="scope-label"><span class="glyph glyph-server" aria-hidden="true"></span><span>Serwery i infrastruktura WWW</span></span>
+                        <span class="scope-track" aria-hidden="true"><span class="scope-fill"></span></span>
+                        <span class="scope-count" aria-label="5 powiązanych pozycji">5</span>
+                        <span class="scope-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="scope-details">
+                        <p>Hosting, konfiguracja zaplecza, integracja usług i obsługa środowisk serwerowych.</p>
+                        <ul class="scope-examples">
+                            <li><a href="projekty/44games-website.html">44Games Studio - Website</a></li>
+                            <li><a href="projekty/44games-beta.html">44Games Beta Platform</a></li>
+                            <li><a href="projekty/44games-id.html">44Games ID</a></li>
+                            <li><a href="projekty/ur-plan-web.html">UR Plan Web</a></li>
+                            <li><a href="projekty/jarvis-core.html">Jarvis Core &amp; Windows Agent</a></li>
+                        </ul>
+                    </div>
+                </details>
+                <details class="scope-row">
+                    <summary class="scope-summary" style="--count: 6">
+                        <span class="scope-label"><span class="glyph glyph-layout" aria-hidden="true"></span><span>Projektowanie UI/UX</span></span>
+                        <span class="scope-track" aria-hidden="true"><span class="scope-fill"></span></span>
+                        <span class="scope-count" aria-label="6 powiązanych pozycji">6</span>
+                        <span class="scope-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="scope-details">
+                        <p>Projektowanie czytelnych i spójnych interfejsów dla aplikacji i stron internetowych.</p>
+                        <ul class="scope-examples">
+                            <li><a href="projekty/luma-browser.html">Luma Browser</a></li>
+                            <li><a href="projekty/ur-plan.html">UR Plan</a></li>
+                            <li><a href="projekty/wu-ur.html">Wirtualna Uczelnia UR</a></li>
+                            <li><a href="projekty/44games-launcher.html">44Games Launcher</a></li>
+                            <li><a href="projekty/luma-website.html">Luma Browser - Website</a></li>
+                            <li><a href="projekty/portfolio.html">Portfolio - Patrick Jarosz</a></li>
+                        </ul>
+                    </div>
+                </details>
+                <details class="scope-row">
+                    <summary class="scope-summary" style="--count: 2">
+                        <span class="scope-label"><span class="glyph glyph-wrench" aria-hidden="true"></span><span>Serwis PC i sieci</span></span>
+                        <span class="scope-track" aria-hidden="true"><span class="scope-fill"></span></span>
+                        <span class="scope-count" aria-label="2 powiązanych pozycji">2</span>
+                        <span class="scope-chevron" aria-hidden="true"></span>
+                    </summary>
+                    <div class="scope-details">
+                        <p>Diagnostyka sprzętu, systemy operacyjne, obsługa urządzeń oraz lokalne sieci komputerowe.</p>
+                        <ul class="scope-examples">
+                            <li><a href="#inf02">INF.02 – zakres kwalifikacji</a></li>
+                            <li><a href="#experience-service">Praktyka w serwisie komputerowym</a></li>
+                        </ul>
+                    </div>
+                </details>
+            </div>
+        </section>
+
+        <section id="projekt">
+            <div class="section-title">
+                <h2>Moje projekty</h2>
+                <p>Aplikacje, technologie webowe, systemy i gry.</p>
+            </div>
+            <div id="project-controls" class="project-controls" hidden>
+                <div class="filters" role="group" aria-label="Kategorie projektów">
+                    <button type="button" data-filter="all" aria-pressed="true" class="active">Wszystkie</button>
+                    <button type="button" data-filter="app" aria-pressed="false">Aplikacje</button>
+                    <button type="button" data-filter="web" aria-pressed="false">Web</button>
+                    <button type="button" data-filter="system" aria-pressed="false">Systemy</button>
+                    <button type="button" data-filter="game" aria-pressed="false">Gry</button>
+                </div>
+                <label class="search-label" for="project-search">Szukaj projektu</label>
+                <input type="search" id="project-search" placeholder="Nazwa, opis lub technologia">
+                <p id="project-status" class="search-status" aria-live="polite"></p>
+            </div>
+
+            <div class="project-grid">
+                <article class="project" data-category="app">
+                    <figure class="media project-media media-app">
+                        <img src="img/luma-browser.jpg" alt="Luma Browser" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>Aplikacja</span><span class="status">Rozwijany</span></div>
+                        <h3>Luma Browser</h3>
+                        <p>Przeglądarka desktopowa skupiona na produktywności, wydajności i nowoczesnym interfejsie użytkownika.</p>
+                        <ul class="tags">
+                            <li>Rust</li>
+                            <li>Tauri</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/luma-browser.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="app">
+                    <figure class="media project-media media-app">
+                        <img src="img/ur-plan.jpg" alt="UR Plan" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>Aplikacja</span><span class="status">Rozwijany</span></div>
+                        <h3>UR Plan</h3>
+                        <p>Aplikacja mobilna do organizacji zajęć studentów Uniwersytetu Rzeszowskiego, uwzględniająca grupy i tygodnie A/B.</p>
+                        <ul class="tags">
+                            <li>SwiftUI</li>
+                            <li>Java</li>
+                            <li>PHP</li>
+                            <li>MySQL</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/ur-plan.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="web">
+                    <figure class="media project-media media-web">
+                        <img src="img/ur-plan-web.jpg" alt="UR Plan Web" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>Web</span><span class="status">Rozwijany</span></div>
+                        <h3>UR Plan Web</h3>
+                        <p>Internetowa wersja systemu organizacji planu zajęć i infrastruktura serwerowa do synchronizacji harmonogramów.</p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>PHP</li>
+                            <li>MySQL</li>
+                            <li>REST API</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/ur-plan-web.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="app">
+                    <figure class="media project-media media-app">
+                        <img src="img/jarvis.jpg" alt="Jarvis Local" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>Aplikacja</span><span class="status">Rozwijany</span></div>
+                        <h3>Jarvis Local</h3>
+                        <p>Lokalny asystent głosowy do wykonywania poleceń, uruchamiania programów i automatyzacji pracy komputera.</p>
+                        <ul class="tags">
+                            <li>Rust</li>
+                            <li>STT</li>
+                            <li>TTS</li>
+                            <li>Automatyzacja</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/jarvis.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="system">
+                    <figure class="media project-media media-system">
+                        <img src="img/clearos.jpg" alt="ClearOS" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>System</span><span class="status">Eksperymentalny</span></div>
+                        <h3>ClearOS</h3>
+                        <p>Projekt personalizacji i automatyzacji środowiska Windows 11, obejmujący konfigurację oraz proces instalacji.</p>
+                        <ul class="tags">
+                            <li>PowerShell</li>
+                            <li>Windows</li>
+                            <li>DISM</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/clearos.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="system">
+                    <figure class="media project-media media-system">
+                        <img src="img/frameos.jpg" alt="FrameOS" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>System</span><span class="status">Koncepcja i rozwój</span></div>
+                        <h3>FrameOS</h3>
+                        <p>Środowisko dla stanowisk gamingowych, z koncepcją zarządzania sesjami, uruchamiania gier i administracji.</p>
+                        <ul class="tags">
+                            <li>Windows</li>
+                            <li>PowerShell</li>
+                            <li>Automatyzacja</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/frameos.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="web">
+                    <figure class="media project-media media-web">
+                        <img src="img/44games-website.jpg" alt="44Games Studio - Website" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>Web</span><span class="status">Rozwijany</span></div>
+                        <h3>44Games Studio - Website</h3>
+                        <p>Strona internetowa studia gier 44Games, prezentująca jego działalność, projekty i informacje o zespole.</p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>SEO</li>
+                            <li>Hosting</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/44games-website.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="web">
+                    <figure class="media project-media media-web">
+                        <img src="img/44games-beta.jpg" alt="44Games Beta Platform" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>Web</span><span class="status">Rozwijany</span></div>
+                        <h3>44Games Beta Platform</h3>
+                        <p>Platforma do organizacji beta-testów, obsługi zgłoszeń, kluczy dostępu i panelu administracyjnego.</p>
+                        <ul class="tags">
+                            <li>PHP</li>
+                            <li>MySQL</li>
+                            <li>PDO</li>
+                            <li>Backend</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/44games-beta.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="web">
+                    <figure class="media project-media media-web">
+                        <img src="img/luma-website.jpg" alt="Luma Browser - Website" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>Web</span><span class="status">Rozwijany</span></div>
+                        <h3>Luma Browser - Website</h3>
+                        <p>Strona produktowa przeglądarki Luma Browser prezentująca funkcje, aktualizacje i wersje instalacyjne.</p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>UI/UX</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/luma-website.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="app">
+                    <figure class="media project-media media-app">
+                        <img src="img/wu-ur.jpg" alt="Wirtualna Uczelnia UR" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>Aplikacja</span><span class="status">Prototyp</span></div>
+                        <h3>Wirtualna Uczelnia UR</h3>
+                        <p>Projekt aplikacji iOS ułatwiającej korzystanie z usług Wirtualnej Uczelni, w tym dostępu do planu zajęć i ogłoszeń.</p>
+                        <ul class="tags">
+                            <li>Swift</li>
+                            <li>SwiftUI</li>
+                            <li>HTTP</li>
+                            <li>iOS</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/wu-ur.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="system">
+                    <figure class="media project-media media-system">
+                        <img src="img/jarvis-core.jpg" alt="Jarvis Core &amp; Windows Agent" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>System</span><span class="status">Prototyp</span></div>
+                        <h3>Jarvis Core &amp; Windows Agent</h3>
+                        <p>Zaplecze serwerowe i agent Windows do zdalnej automatyzacji komputera, integracji usług i obsługi zadań.</p>
+                        <ul class="tags">
+                            <li>API</li>
+                            <li>VPS</li>
+                            <li>Windows</li>
+                            <li>PowerShell</li>
+                            <li>HTTP</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/jarvis-core.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="app">
+                    <figure class="media project-media media-app">
+                        <img src="img/44games-launcher.jpg" alt="44Games Launcher" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>Aplikacja</span><span class="status">Prototyp historyczny</span></div>
+                        <h3>44Games Launcher</h3>
+                        <p>Wczesna koncepcja launchera gier 44Games z biblioteką tytułów, kontem użytkownika i integracją z witryną studia.</p>
+                        <ul class="tags">
+                            <li>Godot Engine</li>
+                            <li>GDScript</li>
+                            <li>UI/UX</li>
+                            <li>API</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/44games-launcher.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="web">
+                    <figure class="media project-media media-web">
+                        <img src="img/44games-id.jpg" alt="44Games ID" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>Web</span><span class="status">Prototyp</span></div>
+                        <h3>44Games ID</h3>
+                        <p>Koncepcja wspólnego systemu kont i logowania dla infrastruktury internetowej 44Games.</p>
+                        <ul class="tags">
+                            <li>PHP</li>
+                            <li>MySQL</li>
+                            <li>PDO</li>
+                            <li>Backend</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/44games-id.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project" data-category="web">
+                    <figure class="media project-media media-web">
+                        <img src="img/portfolio.jpg" alt="Portfolio - Patrick Jarosz" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>Web</span><span class="status">Rozwijany</span></div>
+                        <h3>Portfolio - Patrick Jarosz</h3>
+                        <p>Dwujęzyczna witryna prezentująca moje projekty, doświadczenie, kwalifikacje zawodowe i techniczne notatki.</p>
+                        <ul class="tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>SEO</li>
+                            <li>Accessibility</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/portfolio.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project featured" data-category="game">
+                    <figure class="media project-media media-game">
+                        <img src="img/no-god-game.jpg" alt="No God Game: Tempestara" loading="lazy" decoding="async">
+                        <figcaption class="media-caption">Wizualizacja projektu</figcaption>
+                    </figure>
+                    <div class="project-body">
+                        <div class="project-meta"><span>Gra</span><span class="status">Projekt zespołowy</span></div>
+                        <h3>No God Game: Tempestara</h3>
+                        <p>Gra 2D Dark Fantasy RPG łącząca eksplorację, walkę taktyczną i narrację, tworzona przez zespół 44Games Studio w ramach projektu koła naukowego.</p>
+                        <ul class="tags">
+                            <li>Godot Engine</li>
+                            <li>GDScript</li>
+                            <li>Git</li>
+                            <li>Game Development</li>
+                        </ul>
+                        <div class="project-actions">
+                            <button type="button" class="quick-preview" hidden>Szybki podgląd</button>
+                            <a class="details-link" href="projekty/no-god-game.html">Zobacz szczegóły ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="skills">
+            <div class="section-title">
+                <h2>Technologie i narzędzia</h2>
+                <p>Technologie, z którymi pracuję i których się uczę.</p>
+            </div>
+            <div class="skill-grid">
+                <article class="skill">
+                    <h3>Języki programowania</h3>
+                    <ul class="tags">
+                        <li>C</li>
+                        <li>Rust</li>
+                        <li>Java</li>
+                        <li>Swift</li>
+                        <li>JavaScript</li>
+                        <li>PHP</li>
+                        <li>GDScript</li>
+                        <li>R</li>
+                    </ul>
+                </article>
+                <article class="skill">
+                    <h3>Web Development</h3>
+                    <ul class="tags">
+                        <li>HTML</li>
+                        <li>CSS</li>
+                        <li>JavaScript</li>
+                        <li>SEO</li>
+                        <li>UI/UX</li>
+                    </ul>
+                </article>
+                <article class="skill">
+                    <h3>Backend i bazy danych</h3>
+                    <ul class="tags">
+                        <li>PHP</li>
+                        <li>MySQL</li>
+                        <li>SQL</li>
+                        <li>PDO</li>
+                        <li>REST API</li>
+                        <li>JSON</li>
+                    </ul>
+                </article>
+                <article class="skill">
+                    <h3>Frameworki i silniki</h3>
+                    <ul class="tags">
+                        <li>Godot Engine</li>
+                        <li>Tauri</li>
+                        <li>SwiftUI</li>
+                    </ul>
+                </article>
+                <article class="skill">
+                    <h3>Narzędzia programistyczne</h3>
+                    <ul class="tags">
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>Visual Studio Code</li>
+                        <li>Xcode</li>
+                        <li>Android Studio</li>
+                        <li>PowerShell</li>
+                    </ul>
+                </article>
+                <article class="skill">
+                    <h3>Administracja i infrastruktura</h3>
+                    <ul class="tags">
+                        <li>Windows</li>
+                        <li>macOS</li>
+                        <li>Linux</li>
+                        <li>VPS</li>
+                        <li>SSH</li>
+                        <li>FTP</li>
+                        <li>DNS</li>
+                        <li>Hosting WWW</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="education">
+            <div class="section-title"><h2>Edukacja</h2></div>
+            <div class="timeline">
+                <article class="education">
+                    <p class="date"><time datetime="2026">2026</time> – obecnie</p>
+                    <h3>Uniwersytet Rzeszowski</h3>
+                    <p>Kierunek: Informatyka</p>
+                </article>
+                <article class="education">
+                    <p class="date"><time datetime="2021">2021</time> – <time datetime="2026">2026</time></p>
+                    <h3>Zespół Szkół nr 3 w Sanoku</h3>
+                    <p>Kształcenie w zawodzie technik informatyk. Programowanie, sieci, systemy operacyjne i obsługa sprzętu komputerowego.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="qualifications">
+            <div class="section-title"><h2>Kwalifikacje zawodowe</h2></div>
+            <div class="qualification-grid">
+                <article class="qualification" id="inf02">
+                    <h3>INF.02</h3>
+                    <p>Administracja i eksploatacja systemów komputerowych, urządzeń peryferyjnych i lokalnych sieci komputerowych.</p>
+                    <ul class="tags">
+                        <li>Serwis komputerowy</li>
+                        <li>Systemy operacyjne</li>
+                        <li>Sieci lokalne</li>
+                    </ul>
+                    <figure class="media certificate-media">
+                        <div class="media-placeholder qualification-placeholder"><img src="img/inf02-illustration.jpg" alt="" loading="lazy" decoding="async"><span class="media-caption">Ilustracja zakresu kwalifikacji</span></div>
+                        <img data-src="img/inf02.jpg" alt="Dokument kwalifikacji INF.02" loading="lazy" decoding="async" hidden>
+                    </figure>
+                    <a class="details-link optional-file" data-file="inf02" href="files/inf02.pdf" target="_blank" rel="noopener noreferrer" hidden>Dokument kwalifikacji (PDF) ↗</a>
+                </article>
+                <article class="qualification" id="inf03">
+                    <h3>INF.03</h3>
+                    <p>Tworzenie i administrowanie stronami i aplikacjami internetowymi oraz bazami danych.</p>
+                    <ul class="tags">
+                        <li>Strony WWW</li>
+                        <li>Aplikacje webowe</li>
+                        <li>Bazy danych</li>
+                    </ul>
+                    <figure class="media certificate-media">
+                        <div class="media-placeholder qualification-placeholder"><img src="img/inf03-illustration.jpg" alt="" loading="lazy" decoding="async"><span class="media-caption">Ilustracja zakresu kwalifikacji</span></div>
+                        <img data-src="img/inf03.jpg" alt="Dokument kwalifikacji INF.03" loading="lazy" decoding="async" hidden>
+                    </figure>
+                    <a class="details-link optional-file" data-file="inf03" href="files/inf03.pdf" target="_blank" rel="noopener noreferrer" hidden>Dokument kwalifikacji (PDF) ↗</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="experience">
+            <div class="section-title"><h2>Doświadczenie</h2></div>
+            <div class="timeline">
+                <article class="experience" id="experience-44games">
+                    <h3>44Games Studio</h3>
+                    <p>Współtworzenie zespołowych projektów gier komputerowych oraz rozwój infrastruktury i projektów internetowych studia.</p>
+                </article>
+                <article class="experience">
+                    <h3>Projekty indywidualne</h3>
+                    <p>Samodzielne projektowanie aplikacji desktopowych, mobilnych i internetowych, rozwiązań serwerowych oraz automatyzacji.</p>
+                </article>
+                <article class="experience" id="experience-service">
+                    <h3>Praktyka zawodowa w serwisie komputerowym</h3>
+                    <p>Praktyczne doświadczenie związane z obsługą, diagnostyką i serwisowaniem sprzętu komputerowego. Ocena końcowa: celująca (6).</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="blog">
+            <div class="section-title">
+                <h2>Blog</h2>
+                <p>Notatki techniczne i zagadnienia związane z moimi projektami.</p>
+            </div>
+            <div class="blog-controls" id="blog-controls" hidden>
+                <div class="filters" role="group" aria-label="Kategorie wpisów">
+                    <button type="button" data-blog-filter="all" aria-pressed="true" class="active">Wszystkie</button>
+                    <button type="button" data-blog-filter="apps" aria-pressed="false">Aplikacje</button>
+                    <button type="button" data-blog-filter="web" aria-pressed="false">Web</button>
+                    <button type="button" data-blog-filter="systems" aria-pressed="false">Systemy</button>
+                    <button type="button" data-blog-filter="games" aria-pressed="false">Game dev</button>
+                </div>
+                <label class="search-label" for="blog-search">Szukaj wpisu</label>
+                <input type="search" id="blog-search" placeholder="Tytuł lub temat">
+                <p id="blog-status" class="search-status" aria-live="polite"></p>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card" data-blog-category="apps">
+                    <figure class="blog-media"><img src="img/blog-projektowanie-planu.jpg" alt="" loading="lazy" decoding="async"></figure>
+                    <div class="blog-meta"><span>Aplikacje</span><span>1 min</span></div>
+                    <h3>Jak zaprojektować aplikację do planu zajęć?</h3>
+                    <p>Notatka o danych, harmonogramach i zmianach planu.</p>
+                    <a class="details-link" href="blog/projektowanie-planu.html">Przeczytaj ↗</a>
+                </article>
+                <article class="blog-card" data-blog-category="web">
+                    <figure class="blog-media"><img src="img/blog-strona-i-backend.jpg" alt="" loading="lazy" decoding="async"></figure>
+                    <div class="blog-meta"><span>Web</span><span>1 min</span></div>
+                    <h3>Od strony internetowej do aplikacji webowej</h3>
+                    <p>Notatka o formularzach, bazach danych i panelach administracyjnych.</p>
+                    <a class="details-link" href="blog/strona-i-backend.html">Przeczytaj ↗</a>
+                </article>
+                <article class="blog-card" data-blog-category="apps">
+                    <figure class="blog-media"><img src="img/blog-rust-tauri.jpg" alt="" loading="lazy" decoding="async"></figure>
+                    <div class="blog-meta"><span>Aplikacje</span><span>1 min</span></div>
+                    <h3>Rust i Tauri w aplikacji desktopowej</h3>
+                    <p>Co warto mierzyć podczas optymalizowania przeglądarki desktopowej?</p>
+                    <a class="details-link" href="blog/rust-tauri.html">Przeczytaj ↗</a>
+                </article>
+                <article class="blog-card" data-blog-category="systems">
+                    <figure class="blog-media"><img src="img/blog-asystent-offline.jpg" alt="" loading="lazy" decoding="async"></figure>
+                    <div class="blog-meta"><span>Systemy</span><span>1 min</span></div>
+                    <h3>Lokalny asystent głosowy bez chmury</h3>
+                    <p>Architektura rozpoznawania mowy, komend i odpowiedzi.</p>
+                    <a class="details-link" href="blog/asystent-offline.html">Przeczytaj ↗</a>
+                </article>
+                <article class="blog-card" data-blog-category="apps">
+                    <figure class="blog-media"><img src="img/blog-parser-pdf.jpg" alt="" loading="lazy" decoding="async"></figure>
+                    <div class="blog-meta"><span>Aplikacje</span><span>1 min</span></div>
+                    <h3>Od pliku PDF do planu zajęć</h3>
+                    <p>Jak podejść do parsowania nieregularnych tabel i harmonogramów.</p>
+                    <a class="details-link" href="blog/parser-pdf.html">Przeczytaj ↗</a>
+                </article>
+                <article class="blog-card" data-blog-category="web">
+                    <figure class="blog-media"><img src="img/blog-beta-testing.jpg" alt="" loading="lazy" decoding="async"></figure>
+                    <div class="blog-meta"><span>Web</span><span>1 min</span></div>
+                    <h3>Jak zaprojektować platformę beta-testów</h3>
+                    <p>Zgłoszenia, role użytkowników, klucze i panel administracyjny.</p>
+                    <a class="details-link" href="blog/beta-testing.html">Przeczytaj ↗</a>
+                </article>
+                <article class="blog-card" data-blog-category="systems">
+                    <figure class="blog-media"><img src="img/blog-powershell.jpg" alt="" loading="lazy" decoding="async"></figure>
+                    <div class="blog-meta"><span>Systemy</span><span>1 min</span></div>
+                    <h3>PowerShell w automatyzacji Windows</h3>
+                    <p>Powtarzalna konfiguracja systemu bez przypadkowych zmian.</p>
+                    <a class="details-link" href="blog/powershell.html">Przeczytaj ↗</a>
+                </article>
+                <article class="blog-card" data-blog-category="games">
+                    <figure class="blog-media"><img src="img/blog-godot-loot.jpg" alt="" loading="lazy" decoding="async"></figure>
+                    <div class="blog-meta"><span>Game dev</span><span>1 min</span></div>
+                    <h3>System skrzyń i zapisu stanu w Godot</h3>
+                    <p>Jak oddzielić definicje przedmiotów, losowanie i stan świata gry.</p>
+                    <a class="details-link" href="blog/godot-loot.html">Przeczytaj ↗</a>
+                </article>
+                <article class="blog-card" data-blog-category="web">
+                    <figure class="blog-media"><img src="img/blog-seo-studio.jpg" alt="" loading="lazy" decoding="async"></figure>
+                    <div class="blog-meta"><span>Web</span><span>1 min</span></div>
+                    <h3>Podstawy SEO dla strony studia gier</h3>
+                    <p>Metadane, struktura podstron, indeksowanie i czytelne opisy projektów.</p>
+                    <a class="details-link" href="blog/seo-studio.html">Przeczytaj ↗</a>
+                </article>
+                <article class="blog-card" data-blog-category="games">
+                    <figure class="blog-media"><img src="img/blog-git-zespol.jpg" alt="" loading="lazy" decoding="async"></figure>
+                    <div class="blog-meta"><span>Game dev</span><span>1 min</span></div>
+                    <h3>Git w zespołowym projekcie gry</h3>
+                    <p>Gałęzie, małe commity i bezpieczne łączenie zmian.</p>
+                    <a class="details-link" href="blog/git-zespol.html">Przeczytaj ↗</a>
+                </article>
+            </div>
+        </section>
+
+        <section id="contact" aria-labelledby="contact-title">
+            <div class="section-title">
+                <h2 id="contact-title">Kontakt</h2>
+                <p>Masz pomysł na projekt, pytanie lub propozycję współpracy? Skontaktuj się ze mną bezpośrednio przez e-mail.</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card contact-email">
+                    <div class="contact-icon"><span class="glyph glyph-mail" aria-hidden="true"></span></div>
+                    <h3>Adres e-mail</h3>
+                    <address><a class="contact-email-address" href="mailto:ptrckjarosz@gmail.com">ptrckjarosz@gmail.com</a></address>
+                    <div class="contact-actions">
+                        <a class="button primary contact-write" href="mailto:ptrckjarosz@gmail.com"><span class="glyph glyph-mail" aria-hidden="true"></span>Napisz wiadomość</a>
+                        <button class="button contact-copy" type="button" aria-label="Skopiuj adres e-mail" hidden><span class="glyph glyph-copy" aria-hidden="true"></span>Kopiuj</button>
+                    </div>
+                    <p class="contact-status" role="status" aria-live="polite"></p>
+                </div>
+
+                <div class="contact-card contact-profiles">
+                    <h3>Profile i CV</h3>
+                    <ul class="contact-links">
+                        <li><a class="contact-link" href="https://github.com/mrzajonc" target="_blank" rel="noopener noreferrer" aria-label="GitHub – otwiera się w nowej karcie"><span class="contact-icon"><span class="glyph glyph-github" aria-hidden="true"></span></span><span class="contact-link-info"><strong>GitHub</strong><small>@mrzajonc</small></span><span class="glyph glyph-external contact-arrow" aria-hidden="true"></span></a></li>
+                        <li><a class="contact-link" href="https://44games.pl" target="_blank" rel="noopener noreferrer" aria-label="44Games Studio – otwiera się w nowej karcie"><span class="contact-icon"><span class="glyph glyph-gamepad" aria-hidden="true"></span></span><span class="contact-link-info"><strong>44Games Studio</strong><small>44games.pl</small></span><span class="glyph glyph-external contact-arrow" aria-hidden="true"></span></a></li>
+                        <li><a class="contact-link" href="cv.html"><span class="contact-icon"><span class="glyph glyph-file" aria-hidden="true"></span></span><span class="contact-link-info"><strong>Curriculum vitae</strong><small>Zobacz lub wydrukuj CV</small></span><span class="glyph glyph-external contact-arrow" aria-hidden="true"></span></a></li>
+                        <li class="optional-file" data-file="cv" hidden><a class="contact-link optional-file" href="files/cv.pdf" download><span class="contact-icon"><span class="glyph glyph-download" aria-hidden="true"></span></span><span class="contact-link-info"><strong>Pobierz CV (PDF)</strong></span></a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <dialog id="project-preview" aria-labelledby="preview-title">
+        <div class="preview-header">
+            <h2 id="preview-title"></h2>
+            <button type="button" class="icon-button preview-close" aria-label="Zamknij podgląd" title="Zamknij">×</button>
+        </div>
+        <figure class="preview-media" id="preview-figure" hidden><img id="preview-image" alt=""><figcaption class="media-caption">Wizualizacja projektu</figcaption></figure>
+        <p id="preview-meta" class="eyebrow"></p>
+        <p id="preview-description"></p>
+        <ul class="tags" id="preview-tags"></ul>
+        <a class="button primary" id="preview-link" href="#projekt">Pełne informacje ↗</a>
+    </dialog>
+
+    <footer>
+        <div class="footer-top">
+            <div class="footer-info">
+                <p>Patrick Jarosz</p>
+                <p>Software Developer &amp; IT Technician</p>
+            </div>
+            <nav aria-label="Nawigacja w stopce">
+                <ul>
+                    <li><a href="#privacy">Prywatność</a></li>
+                    <li><a href="#copyright">Prawa autorskie</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+        </div>
+        <section id="copyright">
+            <h2>Prawa autorskie</h2>
+            <p>Autorskie materiały publikowane na stronie podlegają ochronie prawnej, z uwzględnieniem udzielonych licencji i wyjątków przewidzianych przez prawo.</p>
+            <p>Nazwy, znaki towarowe i materiały innych podmiotów, w tym projekty zespołowe, pozostają własnością odpowiednich uprawnionych.</p>
+        </section>
+
+        <section id="privacy">
+            <h2>Informacja o prywatności</h2>
+            <p>Kod portfolio nie zawiera formularza kontaktowego, narzędzi analitycznych ani własnych mechanizmów śledzenia. Zmiana motywu nie zapisuje danych na urządzeniu.</p>
+            <p>Zewnętrzne serwisy działają zgodnie z zasadami prywatności ich operatorów.</p>
+            <!-- Uzupełnij informacje o administratorze i przetwarzaniu danych zgodnie z rzeczywistą konfiguracją hostingu. -->
+        </section>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year">2026</span> Patrick Jarosz. Wszelkie prawa zastrzeżone.</p>
+            <a href="#top">Powrót na górę ↑</a>
+        </div>
+    </footer>
+    <a href="#top" class="back-to-top icon-button" title="Powrót na górę" aria-label="Powrót na górę" hidden><span aria-hidden="true">↑</span></a>
+</body>
+</html>
